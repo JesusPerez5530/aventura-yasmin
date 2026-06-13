@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una sorpresa para ti</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="estrellas"></div>
+    <div id="inicio" class="pantalla">
+
+    <h1>🎂 Feliz cumpleaños, Yasmin 🎂</h1>
+
+    <p>
+        Antes de comenzar...
+    </p>
+
+    <p>
+        Este no es un regalo cualquiera.
+    </p>
+
+    <p>
+        Es una pequeña aventura preparada especialmente para ti.
+    </p>
+
+    <button onclick="iniciarAventura()">
+    ✨ Comenzar ✨
+</button>
+
+</div>
+
+<div id="pantalla1" class="pantalla oculto">
+            <h1>✨ Una pequeña aventura te espera ✨</h1>
+
+        <p class="progreso">Misión 1 de 17</p>
+
+        <p>
+            Hoy no es un día cualquiera. Alguien decidió que merecías algo más que un simple "feliz cumpleaños".
+        </p>
+
+        <button onclick="mostrarPantalla2()">
+            Comenzar misión
+        </button>
+    </div>
+
+    <div id="pantalla2" class="pantalla oculto">
+        <h1>🎂 Feliz cumpleaños 🎂</h1>
+
+        <p class="progreso">Misión 2 de 17</p>
+
+        <p>
+            Espero que este nuevo año de vida esté lleno de paz, sonrisas sinceras y momentos inolvidables.
+        </p>
+
+        <button onclick="mostrarPantalla3()">
+            Continuar
+        </button>
+    </div>
+
+    <div id="pantalla3" class="pantalla oculto">
+        <h1>🔍 Primera pista</h1>
+
+        <p class="progreso">Misión 3 de 17</p>
+
+        <p>
+            Lo que te espera hoy no puede guardarse en una caja.
+        </p>
+
+        <p>
+            Tampoco puede envolverse con papel de regalo.
+        </p>
+
+        <button onclick="mostrarPantalla4()">
+    Siguiente pista
+</button>
+    </div>
+    <div id="pantalla4" class="pantalla oculto">
+
+    <h1>🕵️ Segunda pista</h1>
+
+    <p class="progreso">Misión 4 de 17</p>
+
+    <p>
+        Este regalo no se quedará en una estantería.
+    </p>
+
+    <p>
+        Se convertirá en un recuerdo.
+    </p>
+
+    <button onclick="mostrarPantalla5()">
+        Continuar
+    </button>
+
+</div>
+<div id="pantalla5" class="pantalla oculto">
+
+    <h1>🎮 Mini misión</h1>
+
+    <p class="progreso">Misión 5 de 17</p>
+
+    <p>
+        Antes de continuar...
+    </p>
+
+    <p>
+        Elige una opción:
+    </p>
+
+    <button onclick="mostrarPantalla6()">
+        ☕ Café
+    </button>
+
+    <button onclick="mostrarPantalla6()">
+        🍰 Postre
+    </button>
+
+</div>
+<div id="pantalla6" class="pantalla oculto">
+
+    <h1>✨ Tercera pista</h1>
+
+    <p class="progreso">Misión 6 de 17</p>
+
+    <p>
+        Lo que te espera no será un objeto.
+    </p>
+
+    <p>
+        Será un momento que recordarás durante mucho tiempo.
+    </p>
+
+    <button onclick="mostrarPantalla7()">
+        Continuar
+    </button>
+
+</div>
+<div id="pantalla7" class="pantalla oculto">
+
+    <h1>🔒 Acceso restringido</h1>
+
+    <p class="progreso">Misión 7 de 17</p>
+
+    <p>
+        Ingresa la contraseña para descubrir la siguiente pista.
+    </p>
+
+    <input type="text" id="clave" placeholder="Escribe aquí">
+
+    <br><br>
+
+    <button onclick="verificarClave()">
+        Verificar
+    </button>
+
+</div>
+<div id="pantalla8" class="pantalla oculto">
+
+    <h1>⏳ Cuenta regresiva</h1>
+
+    <p class="progreso">Misión 8 de 17</p>
+
+    <p>
+        Cada gran aventura comienza con una decisión.
+    </p>
+
+    <p>
+        Y algunas experiencias valen mucho más que cualquier objeto.
+    </p>
+
+    <h2 id="contador">3</h2>
+
+    <button onclick="mostrarPantalla9()">
+        Continuar
+    </button>
+
+</div>
+<div id="pantalla9" class="pantalla oculto">
+
+    <h1>💌 Un pequeño mensaje</h1>
+
+    <p class="progreso">Misión 9 de 17</p>
+
+    <p>
+        Yasmin, algunas personas llegan a nuestra vida y logran hacer que los días comunes se sientan un poco más especiales.
+    </p>
+
+    <p>
+        Y aunque todavía quedan muchas historias por vivir, quería que este cumpleaños fuera diferente.
+    </p>
+
+    <p>
+        Porque las personas importantes merecen recuerdos importantes.
+    </p>
+
+    <button onclick="mostrarPantalla10()">
+        Continuar
+    </button>
+
+</div>
+<div id="pantalla10" class="pantalla oculto">
+
+    <h1>🎁 La gran pista</h1>
+
+    <p class="progreso">Misión 10 de 17</p>
+
+    <p>
+        Este regalo no se puede tocar.
+    </p>
+
+    <p>
+        No se puede guardar en una repisa.
+    </p>
+
+    <p>
+        Pero estoy seguro de que lo recordarás durante mucho tiempo.
+    </p>
+
+    <button onclick="mostrarPantalla11()">
+        Estoy lista
+    </button>
+
+</div>
+<div id="pantalla11" class="pantalla oculto">
+
+    <h1>🤔 Última pregunta</h1>
+
+    <p class="progreso">Misión 11 de 17</p>
+
+    <p>
+        ¿Estás lista para descubrir la sorpresa que alguien preparó especialmente para ti?
+    </p>
+
+    <button onclick="mostrarPantalla12()">
+        ¡Sí!
+    </button>
+
+</div>
+<div id="pantalla12" class="pantalla oculto">
+
+    <h1>🎉 ¡Sorpresa! 🎉</h1>
+
+    <p class="progreso">Misión 12 de 17</p>
+
+    <p>
+        Yasmin...
+    </p>
+
+    <p>
+        Después de tantas pistas, llegó el momento de revelarte el regalo.
+    </p>
+
+    <p>
+        Quería obsequiarte algo que no se guarda en una caja,
+        sino en la memoria y en el corazón.
+    </p>
+
+    <button onclick="mostrarPantalla13()">
+        Descubrir mi regalo
+    </button>
+
+</div>
+<div id="pantalla13" class="pantalla oculto">
+
+    <h1>🎫 ¡Te Vas De Aventura! 🎫</h1>
+
+    <p class="progreso">Misión 13 de 17</p>
+
+    <p>
+        <p id="mensajeRevelacion"></p>
+    </p>
+
+    <p>
+        Espero que este regalo te recuerde lo especial que eres
+        y que algunos momentos merecen ser vividos en su maxima felicidad.
+    </p>
+
+    <h2>
+        Te invito a que vivas una experiencia inolvidable junto a...
+    </h2>
+
+    <h1>
+            <img src="imagenes/boletas.jpg.webp" alt="Boletas" class="boleta">
+        🎤 DANTE GEBEL 🎤
+    </h1>
+
+    <button onclick="mostrarPantalla14()">
+        Ver mi invitación
+    </button>
+
+</div>
+<div id="pantalla14" class="pantalla oculto">
+
+    <h1>💌 Invitación oficial 💌</h1>
+
+    <p class="progreso">Misión 14 de 17</p>
+
+    <p>
+        Yasmin:
+    </p>
+
+    <p>
+        Por medio de la presente, queda cordialmente invitada
+        a ir a una noche llena de historias,
+        risas, reflexiones y momentos que seguramente recordaras mucho.
+    </p>
+
+    <p>
+        Yas adulta:
+        aprovechalo porque dijiste que no volveria a pasar. 😊
+    </p>
+
+    <button onclick="mostrarPantalla15()">
+        Aceptar invitación
+    </button>
+
+</div>
+<div id="pantalla15" class="pantalla oculto">
+
+    <h1>🎟 Tus entradas 🎟</h1>
+
+    <p class="progreso">Misión 15 de 17</p>
+
+    <img src="imagenes/Boleta Lista.jpeg" alt="Boletas" class="boleta">
+
+    <p>
+        Porque algunas personas merecen regalos...
+    </p>
+
+    <p>
+        Pero otras merecen experiencias que se conviertan en recuerdos.
+    </p>
+
+    <button onclick="mostrarPantalla16()">
+        Continuar
+    </button>
+
+</div>
+<div id="pantalla16" class="pantalla oculto">
+
+    <h1>✨ Un último detalle ✨</h1>
+
+    <p class="progreso">Misión 16 de 17</p>
+
+    <p>
+        Gracias por llegar hasta aquí.
+    </p>
+
+    <p>
+        Espero que este cumpleaños esté lleno de bendiciones,
+        alegría y muchas razones para sonreír.
+    </p>
+
+    <p>
+        Y aunque todavía haya muchas páginas por escribir,
+        me alegra poder formar parte de este capítulo.
+    </p>
+
+    <button onclick="mostrarPantalla17()">
+        Finalizar aventura
+    </button>
+
+</div>
+<div id="pantalla17" class="pantalla oculto">
+
+    <h1>🎂 Fin de la misión 🎂</h1>
+
+    <p class="progreso">Misión 17 de 17</p>
+
+    <p>
+        Feliz cumpleaños, Yasmin.
+    </p>
+
+    <p>
+    Gracias por aceptar esta aventura.
+</p>
+
+<p>
+    Ahora solo queda una última misión...
+</p>
+
+<h2>
+    Crear un recuerdo inolvidable.
+</h2>
+
+<p>
+    Espero todos los vidos y fotos que tomaras y te tomaras, Yasmin. 😊
+</p>
+
+</div>
+
+    <script>
+        function mostrarPantalla2() {
+            document.getElementById("pantalla1").classList.add("oculto");
+            document.getElementById("pantalla2").classList.remove("oculto");
+        }
+
+        function mostrarPantalla3() {
+            document.getElementById("pantalla2").classList.add("oculto");
+            document.getElementById("pantalla3").classList.remove("oculto");
+        }
+
+        function mostrarPantalla4() {
+    document.getElementById("pantalla3").classList.add("oculto");
+    document.getElementById("pantalla4").classList.remove("oculto");
+}
+function mostrarPantalla5() {
+    document.getElementById("pantalla4").classList.add("oculto");
+    document.getElementById("pantalla5").classList.remove("oculto");
+}
+
+function mostrarPantalla6() {
+    document.getElementById("pantalla5").classList.add("oculto");
+    document.getElementById("pantalla6").classList.remove("oculto");
+}
+function mostrarPantalla7() {
+    document.getElementById("pantalla6").classList.add("oculto");
+    document.getElementById("pantalla7").classList.remove("oculto");
+}
+function verificarClave() {
+
+    let clave = document.getElementById("clave").value;
+
+    if (clave.toLowerCase() === "esperanza") {
+
+        document.getElementById("pantalla7").classList.add("oculto");
+        document.getElementById("pantalla8").classList.remove("oculto");
+
+        iniciarCuentaRegresiva();
+
+    } else {
+
+        alert("Inténtalo nuevamente.");
+
+    }
+
+}
+function iniciarCuentaRegresiva() {
+
+    let numero = 3;
+
+    const contador = document.getElementById("contador");
+
+    contador.innerText = numero;
+
+    const intervalo = setInterval(() => {
+
+        numero--;
+
+        if (numero > 0) {
+
+            contador.innerText = numero;
+
+        } else {
+
+            contador.innerText = "✨";
+
+            clearInterval(intervalo);
+
+        }
+
+    }, 1000);
+
+}
+function mostrarPantalla9() {
+    document.getElementById("pantalla8").classList.add("oculto");
+    document.getElementById("pantalla9").classList.remove("oculto");
+}
+
+function mostrarPantalla10() {
+    document.getElementById("pantalla9").classList.add("oculto");
+    document.getElementById("pantalla10").classList.remove("oculto");
+}
+function mostrarPantalla11() {
+    document.getElementById("pantalla10").classList.add("oculto");
+    document.getElementById("pantalla11").classList.remove("oculto");
+}
+function mostrarPantalla12() {
+    document.getElementById("pantalla11").classList.add("oculto");
+    document.getElementById("pantalla12").classList.remove("oculto");
+}
+function mostrarPantalla13() {
+
+    document.getElementById("pantalla12").classList.add("oculto");
+
+    document.getElementById("pantalla13").classList.remove("oculto");
+
+    escribirTexto(
+        "¡Feliz cumpleaños, Yasmin!",
+        "mensajeRevelacion"
+    );
+
+}
+
+function mostrarPantalla14() {
+    document.getElementById("pantalla13").classList.add("oculto");
+    document.getElementById("pantalla14").classList.remove("oculto");
+}
+
+function mostrarPantalla15() {
+
+    document.getElementById("pantalla14").classList.add("oculto");
+
+    document.getElementById("pantalla15").classList.remove("oculto");
+
+    confetti({
+    particleCount: 120,
+    spread: 90,
+    origin: { y: 0.6 }
+});
+
+setTimeout(() => {
+
+    confetti({
+        particleCount: 120,
+        spread: 110,
+        origin: { x: 0.2, y: 0.6 }
+    });
+
+}, 300);
+
+setTimeout(() => {
+
+    confetti({
+        particleCount: 120,
+        spread: 110,
+        origin: { x: 0.8, y: 0.6 }
+    });
+
+}, 600);
+}
+
+function mostrarPantalla16() {
+    document.getElementById("pantalla15").classList.add("oculto");
+    document.getElementById("pantalla16").classList.remove("oculto");
+}
+
+function mostrarPantalla17() {
+    document.getElementById("pantalla16").classList.add("oculto");
+    document.getElementById("pantalla17").classList.remove("oculto");
+}
+function iniciarAventura() {
+
+    document.getElementById("inicio").classList.add("oculto");
+
+    document.getElementById("pantalla1").classList.remove("oculto");
+
+}
+function escribirTexto(texto, elementoId) {
+
+    let i = 0;
+
+    const elemento = document.getElementById(elementoId);
+
+    elemento.innerHTML = "";
+
+    const intervalo = setInterval(() => {
+
+        elemento.innerHTML += texto.charAt(i);
+
+        i++;
+
+        if (i >= texto.length) {
+
+            clearInterval(intervalo);
+
+        }
+
+    }, 80);
+
+}
+    </script>
+
+</body>
+</html>

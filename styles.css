@@ -1,0 +1,84 @@
+body {
+    background: linear-gradient(135deg, #1e1e2f, #3b2c5a);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 3em;
+}
+
+p {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+button {
+    background: linear-gradient(45deg, #ff7aa2, #ff9ec0);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    margin: 10px;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255, 122, 162, 0.4);
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.pantalla {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.oculto {
+    display: none;
+}
+
+.progreso {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.boleta {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .pantalla {
+        padding: 25px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
